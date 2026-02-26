@@ -1,0 +1,7 @@
+{
+  "name": "NDV24",
+  "description": "NDV 24",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
